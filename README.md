@@ -30,7 +30,7 @@ You need an active Azure subscription, a browser, and a plain text editor. Your 
 
 ### 1. Create the Azure resources
 
-Replace `[yourname]` with your first name in lowercase, without spaces or brackets.
+Replace `[yourname]` in both names with your first name in lowercase. Leave out spaces, punctuation, and brackets. The full storage account name must be 3–24 characters long and use only lowercase letters and numbers.
 
 1. In the [Azure portal](https://portal.azure.com/), navigate to **Resource groups → Create**.
 2. Select your subscription, name the resource group `rg-lab01-[yourname]`, and select **West US**.
@@ -112,19 +112,13 @@ In the storage account, open **Data storage → Containers → `$web` → Upload
 2. Paste the **Primary endpoint** URL you copied when you enabled static website hosting and press Enter.
 3. Confirm that the homepage loads and displays the hiking schedule.
 
-**Optional 404 check.** Append `missing-trail.html` after the final slash of your primary endpoint URL. For example, if Azure gave you `https://stlab01peter123.z13.web.core.windows.net/`, you would open the following URL.
-
-```text
-https://stlab01peter123.z13.web.core.windows.net/missing-trail.html
-```
-
-Use your own hostname. With the sample files, you should see **Page not found**. Select **Return to weekend hikes** to open the homepage. The link uses `href="/"` to return to the root of the same website.
+**Optional 404 check.** In the address bar, keep the primary endpoint Azure gave you and add `missing-trail.html` after the final slash. Press Enter. With the sample files, you should see **Page not found**. Select **Return to weekend hikes** to confirm the link takes you back to the homepage.
 
 ## Troubleshooting
 
 | Symptom | What to check |
 | --- | --- |
-| The storage account name is unavailable | Choose a different suffix. Names are shared across Azure subscriptions. |
+| The storage account name is unavailable | Storage account names must be globally unique. Try adding a few digits after your name. |
 | The homepage returns 404 | Confirm you used the website endpoint and uploaded `index.html` at the root of `$web`. Check for `Index.html` or a hidden `.txt` extension. |
 | A missing page shows Azure's default error | Match the saved error document path to the uploaded `404.html` filename, including capitalization. |
 | The browser downloads a page instead of displaying it | Open the affected file in `$web` and check its **Content-Type** property. Set it to `text/html` and save. |
