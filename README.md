@@ -1,8 +1,12 @@
-# Lab 01 · Hosting a public website on Azure Blob Storage
+# Hosting a public static website on Azure Blob Storage
 
 I deployed a static website for a fictional hiking company so visitors could check trail details, departure times, and prices without signing in. I used Azure Blob Storage because the company only needed to publish a few pages. There was no application server to provision or maintain.
 
 I enabled static website hosting, uploaded the homepage and custom error page to `$web`, and tested both through the primary website endpoint.
+
+## Video Walkthrough
+
+[▶ Watch the Azure Blob Storage Static Website Deployment](https://www.loom.com/share/9894f5e426a146c7b6b408fd0b4ae883)
 
 ## Architecture
 
