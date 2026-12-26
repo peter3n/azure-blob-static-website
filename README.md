@@ -30,16 +30,17 @@ You need an active Azure subscription, a browser, and a plain text editor. Your 
 
 ### 1. Create the Azure resources
 
-Choose a short suffix made of lowercase letters and numbers. Replace `peter123` in both example names below. The full storage account name must be globally unique and contain 3–24 lowercase letters or digits.
+Replace `[yourname]` with your first name in lowercase, without spaces or brackets.
 
-1. In the [Azure portal](https://portal.azure.com/), open **Resource groups → Create**.
-2. Select your subscription, enter `rg-lab01-peter123` with your chosen suffix, and select **West US**. Select **Review + create → Create**.
-3. Open **Storage accounts → Create**. Select the same subscription and use the following settings.
+1. In the [Azure portal](https://portal.azure.com/), navigate to **Resource groups → Create**.
+2. Select your subscription, name the resource group `rg-lab01-[yourname]`, and select **West US**.
+3. Select **Review + create → Create**.
+4. Navigate to **Storage accounts → Create** and configure the following settings.
 
 | Setting | Value |
 | --- | --- |
-| Resource group | Select the group you just created |
-| Storage account name | `stlab01peter123` with your chosen suffix |
+| Resource group | `rg-lab01-[yourname]` |
+| Storage account name | `stlab01[yourname]` |
 | Region | West US |
 | Preferred storage type | Choose the Blob storage option (listed with Azure Data Lake Storage Gen2) |
 | Performance | Standard |
