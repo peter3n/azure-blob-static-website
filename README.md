@@ -35,7 +35,7 @@ Replace `[yourname]` in both names with your first name in lowercase. Leave out 
 1. In the [Azure portal](https://portal.azure.com/), navigate to **Resource groups → Create**.
 2. Select your subscription, name the resource group `rg-lab01-[yourname]`, and select **West US**.
 3. Select **Review + create → Create**.
-4. Navigate to **Storage accounts → Create** and configure the following settings.
+4. Open the resource group you just created, select **+ Create → Storage account → Create**, and configure the following settings.
 
 | Setting | Value |
 | --- | --- |
