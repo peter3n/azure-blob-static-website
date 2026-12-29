@@ -41,17 +41,7 @@ I enabled static website hosting, uploaded the homepage and custom error page to
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    Visitor["Visitor's browser"] -->|"HTTPS GET"| Site
-    Publisher["Authorized publisher"] -->|"Upload via Azure portal"| Blob
-    subgraph Storage["Azure Storage account · West US"]
-        Site["Public static website endpoint"] -->|"Read site content"| Web
-        Blob["Blob service"] -->|"Write site content"| Web
-        Web["$web container"] --> Home["index.html"]
-        Web --> Error["404.html"]
-    end
-```
+![Visitors read pages over HTTPS through the public website endpoint. Authorized publishers upload files through the Blob service. Both paths use the $web container.](./azure-static-website-architecture.png)
 
 I uploaded the HTML files to the `$web` container through the Azure portal. Visitors open the website URL in a browser. Azure serves `index.html` for the homepage and `404.html` when a requested page is missing.
 
